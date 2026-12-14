@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/recova",
+      "destination": "https://recova-landing-page.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/recova/index.html",
+      "destination": "https://recova-landing-page.vercel.app/",
+      "permanent": false
+    }
+  ]
+}

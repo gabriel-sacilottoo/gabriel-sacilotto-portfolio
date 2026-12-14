@@ -1,328 +1,134 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-
+<!doctype html>
+<html lang="pt-BR" data-mode="colagem">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel Sacilotto | Estrategista Digital & Automação</title>
-    <meta name="description"
-        content="Estrategista digital e especialista em automação. Transformando o impossível em possível através de tecnologia e design.">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome (for icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Sacilotto — Produto, design e IA aplicada</title>
+<meta name="description" content="Do trabalho de campo ao protótipo. Conheça os projetos de Gabriel Sacilotto em logística, e-commerce, participação cidadã e automação com IA.">
+<meta name="theme-color" content="#f4f1df">
+<meta property="og:title" content="Gabriel Sacilotto — Product Builder">
+<meta property="og:description" content="Generalista por escolha. Projetos, experimentos e histórias de quem gosta de construir do zero.">
+<link rel="icon" href="atlas/gs.svg">
+<link rel="preload" href="atlas/gabriel.webp" as="image">
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="portfolio.js"></script>
 </head>
-
 <body>
-    <!-- Background Animation (Global Fallback) -->
-    <div class="background-animation">
-        <div class="nebula nebula-1"></div>
-        <div class="nebula nebula-2"></div>
-        <div class="grid-overlay"></div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="glass-nav">
-        <div class="logo">SACILOTTO<span class="dot">.</span></div>
-        <ul class="nav-links">
-            <li><a href="#hero">Início</a></li>
-            <li><a href="#problema">O Desafio</a></li>
-            <li><a href="#solucao">Soluções</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#contato" class="nav-cta">Contato</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <canvas id="hero-canvas"></canvas> <!-- Canvas now inside Hero -->
-        <div class="container hover-trigger">
-            <div class="hero-content">
-                <h1 class="glitch-text" data-text="A Complexidade é apenas a Oportunidade disfarçada.">A Complexidade é
-                    apenas
-                    uma Oportunidade disfarçada.</h1>
-                <p class="subheadline">Sou <strong>Gabriel Sacilotto</strong>, Arquiteto de Ecossistemas Digitais.
-                    Transformo o fluxo caótico de ideias em <strong>tecnologia escalável e estratégias de alta
-                        conversão</strong>.</p>
-                <a href="https://api.whatsapp.com/send?phone=5511980110702" target="_blank"
-                    class="cta-button magnet-btn">
-                    <span>Agendar Diagnóstico Estratégico</span>
-                    <div class="liquid"></div>
-                </a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <!-- Explore text removed -->
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Separator -->
-    <div class="separator-line"></div>
-
-    <!-- The Problem (The Tension) -->
-    <section id="problema" class="problem-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="japanese-icon"><i class="fa-solid fa-shapes"></i></span>
-                <h2>Você tem as peças, mas elas não se encaixam.</h2>
-            </div>
-
-            <div class="problem-grid">
-                <!-- Pain Point 1: Process -->
-                <div class="glass-card pain-card magnetic-border" data-color="#ff4d4d">
-                    <div class="pain-header">
-                        <i class="fa-solid fa-gears icon-pulse text-danger"></i>
-                        <h3>Processo Demorado</h3>
-                    </div>
-                    <p>Você tem a ideia, mas o processo demora. O fluxo não anda e você perde tempo apagando incêndios
-                        operacionais.</p>
-                    <div class="glow-bar danger-bar"></div>
-                </div>
-
-                <!-- Pain Point 2: Automation -->
-                <div class="glass-card pain-card magnetic-border" data-color="#ffcc00">
-                    <div class="pain-header">
-                        <i class="fa-solid fa-robot icon-pulse text-warning"></i>
-                        <h3>Tudo sendo feito manualmente</h3>
-                    </div>
-                    <p>Tem o produto, mas tudo está sendo feito manualmente. Ferramentas que não conversam geram mais
-                        trabalho do que solução.</p>
-                    <div class="glow-bar warning-bar"></div>
-                </div>
-
-                <!-- Pain Point 3: Branding -->
-                <div class="glass-card pain-card magnetic-border" data-color="#ff6600">
-                    <div class="pain-header">
-                        <i class="fa-solid fa-eye-slash icon-pulse text-alert"></i>
-                        <h3>Branding Mudo</h3>
-                    </div>
-                    <p>Tem a visão, mas o branding não comunica. Sua mensagem se perde no ruído e não conecta com quem
-                        precisa.</p>
-                    <div class="glow-bar alert-bar"></div>
-                </div>
-            </div>
-
-            <div class="alert-wrapper center mt-2">
-                <div class="alert-box glass-panel inline-flex">
-                    <div class="pulse-dot"></div>
-                    <span><strong>Alerta:</strong> A fragmentação é o inimigo da inovação.</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Separator -->
-    <div class="separator-line"></div>
-
-    <!-- The Solution (Expertise) -->
-    <section id="solucao" class="solution-section">
-        <div class="container">
-            <div class="section-header center">
-                <h2>Arquitetura. Engenharia. Arte.</h2>
-                <p>Não entrego apenas serviços; construo <strong>infraestruturas de crescimento</strong>. Conecto os
-                    pontos cegos do seu negócio para criar um motor de vendas perpétuo.</p>
-            </div>
-
-            <div class="services-grid">
-                <!-- Branding -->
-                <div class="glass-card service-card" data-category="branding">
-                    <div class="card-media">
-                        <canvas class="service-canvas" data-folder="Video/Estrategia e Branding/Estrategia e Branding"
-                            data-frames="79"></canvas>
-                        <div class="media-overlay"></div> <!-- Neon Dots Overlay -->
-                    </div>
-                    <a href="https://api.whatsapp.com/send?phone=5511980110702&text=Ol%C3%A1%20Gabriel!%20Quero%20transformar%20minha%20marca%20em%20uma%20autoridade%20inconfund%C3%ADvel."
-                        target="_blank" class="card-icon glow-purple">
-                        <i class="fa-solid fa-brain icon-default"></i>
-                        <i class="fa-brands fa-whatsapp icon-hover"></i>
-                    </a>
-                    <div class="card-content-3d">
-                        <h3>Estratégia & Branding</h3>
-                        <p>Posicionamento narrativo que torna sua marca inconfundível no mercado.</p>
-                    </div>
-                </div>
-
-                <!-- Automation -->
-                <div class="glass-card service-card" data-category="automation">
-                    <div class="card-media">
-                        <canvas class="service-canvas" data-folder="Video/Procesos e automações/Procesos e automações"
-                            data-frames="145"></canvas>
-                        <div class="media-overlay"></div>
-                    </div>
-                    <a href="https://api.whatsapp.com/send?phone=5511980110702&text=Gabriel,%20preciso%20automatizar%20meus%20processos%20e%20ganhar%20tempo.%20Como%20podemos%20come%C3%A7ar?"
-                        target="_blank" class="card-icon glow-blue">
-                        <i class="fa-solid fa-gears icon-default"></i>
-                        <i class="fa-brands fa-whatsapp icon-hover"></i>
-                    </a>
-                    <div class="card-content-3d">
-                        <h3>Processos & Automações</h3>
-                        <p>Crio sistemas com n8n e IA que trabalham enquanto você dorme. Otimização real.</p>
-                    </div>
-                </div>
-
-                <!-- Landing Pages -->
-                <div class="glass-card service-card" data-category="landing">
-                    <div class="card-media">
-                        <canvas class="service-canvas"
-                            data-folder="Video/landing page e e-commerce/landing page e e-commerce"
-                            data-frames="299"></canvas>
-                        <div class="media-overlay"></div>
-                    </div>
-                    <a href="https://api.whatsapp.com/send?phone=5511980110702&text=Quero%20uma%20Landing%20Page%20de%20alta%20convers%C3%A3o%20para%20escalar%20minhas%20vendas."
-                        target="_blank" class="card-icon glow-pink">
-                        <i class="fa-solid fa-laptop-code icon-default"></i>
-                        <i class="fa-brands fa-whatsapp icon-hover"></i>
-                    </a>
-                    <div class="card-content-3d">
-                        <h3>Landing Pages & E-commerce</h3>
-                        <p>Design imersivo e arquitetura de conversão para transformar visitantes em clientes.</p>
-                    </div>
-                </div>
-
-                <!-- Audiovisual -->
-                <div class="glass-card service-card" data-category="audiovisual">
-                    <div class="card-media">
-                        <canvas class="service-canvas"
-                            data-folder="Video/Audio visual e apresentações/Audio visual e apresentações"
-                            data-frames="299"></canvas>
-                        <div class="media-overlay"></div>
-                    </div>
-                    <a href="https://api.whatsapp.com/send?phone=5511980110702&text=Preciso%20de%20edi%C3%A7%C3%B5es%20e%20apresenta%C3%A7%C3%B5es%20que%20retenham%20a%20aten%C3%A7%C3%A3o%20do%20meu%20p%C3%BAblico."
-                        target="_blank" class="card-icon glow-cyan">
-                        <i class="fa-solid fa-photo-film icon-default"></i>
-                        <i class="fa-brands fa-whatsapp icon-hover"></i>
-                    </a>
-                    <div class="card-content-3d">
-                        <h3>Audiovisual & Apresentações</h3>
-                        <p>Edição de vídeo e apresentações que contam histórias e retêm a atenção.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Separator -->
-    <div class="separator-line"></div>
-
-    <!-- The Filter (Radical Transparency) -->
-    <section class="filter-section">
-        <div class="container">
-            <div class="glass-card contrast-card">
-                <div class="card-content-3d">
-                    <div class="card-border-gradient"></div>
-                    <h2>O que eu <span class="text-danger">NÃO</span> faço</h2>
-                    <p class="subtitle">(e por que isso é bom para você)</p>
-
-                    <ul class="dont-list">
-                        <li>
-                            <i class="fa-solid fa-ban text-danger"></i>
-                            <div>
-                                <strong>Gestão de Social Media</strong>
-                                <p>Não faço posts para "cumprir tabela".</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-ban text-danger"></i>
-                            <div>
-                                <strong>Tráfego Pago</strong>
-                                <p>Não gerencio seus anúncios, construo a máquina para onde eles apontam.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-ban text-danger"></i>
-                            <div>
-                                <strong>Softwares Legados</strong>
-                                <p>Foco em soluções ágeis e modernas.</p>
-                            </div>
-                        </li>
-                    </ul>
-                    <div class="focus-statement">
-                        <p>Foco 100% da minha energia em estruturar o "motor" do seu negócio, não em pintar a lataria.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="sobre" class="about-section">
-        <div class="container about-grid">
-            <div class="about-image">
-                <div class="image-frame">
-                    <!-- User Image -->
-                    <img src="Imagens/eu.jpg" alt="Gabriel Sacilotto" class="profile-img">
-                    <div class="neon-ring"></div>
-                </div>
-            </div>
-            <div class="about-content">
-                <h2>De Intraempreendedor a Arquiteto de Negócios</h2>
-                <div class="glass-panel">
-                    <p>Minha trajetória é definida pela <strong>convergência</strong>. Não escolhi entre design, código
-                        ou negócios; dominei a interseção entre eles.</p>
-                    <p>Desde projetos de automação que pareciam impossíveis até a construção da <strong>Neo
-                            Takumi</strong>, entendi que
-                        a verdadeira inovação não está na ferramenta, mas em <strong>como ela serve ao
-                            propósito</strong>. Meu trabalho é garantir que sua tecnologia trabalhe para você, e não o
-                        contrário.</p>
-
-                    <!-- Bio Social Links -->
-                    <div class="social-links bio-links" style="margin-top: 1.5rem; justify-content: flex-start;">
-                        <a href="https://api.whatsapp.com/send?phone=5511980110702" target="_blank"><i
-                                class="fa-brands fa-whatsapp"></i></a>
-                        <a href="https://www.linkedin.com/in/gabriel-sacilotto-819343365/" target="_blank"><i
-                                class="fa-brands fa-linkedin"></i></a>
-                    </div>
-                </div>
-
-                <!-- Integrated CTA (Bio Context) -->
-                <div class="cta-block"
-                    style="margin-top: 3rem; text-align: right; display: flex; flex-direction: column; align-items: flex-end;">
-                    <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Seu próximo nível exige uma nova arquitetura.
-                    </h3>
-                    <p style="margin-bottom: 2rem;">A tecnologia certa, na estratégia certa. Vamos construir?</p>
-
-                    <a href="https://api.whatsapp.com/send?phone=5511980110702" target="_blank"
-                        class="cta-button big-cta magnet-btn">
-                        <span>Iniciar Projeto Estratégico</span>
-                        <div class="liquid"></div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer (Simplified) -->
-    <footer id="contato" class="main-footer">
-        <div class="container footer-content center">
-            <div class="footer-bottom">
-                <p>&copy; 2026 Gabriel Sacilotto. Todos os direitos reservados.</p>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/gabriel-sacilotto-819343365/" target="_blank"><i
-                            class="fa-brands fa-linkedin"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-
-</html>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix values=".01 0 0 0 .02 .68 0 0 0 .08 .79 0 0 0 .1 0 0 0 1 0"/></filter>
+<clipPath id="torn" clipPathUnits="objectBoundingBox"><polygon points="0.000,0.003 0.006,0.014 0.013,0.001 0.019,0.000 0.026,0.008 0.032,0.004 0.039,0.001 0.045,0.011 0.052,0.000 0.058,0.009 0.065,0.015 0.071,0.013 0.077,0.018 0.084,0.008 0.090,0.007 0.097,0.005 0.103,0.002 0.110,0.001 0.116,0.015 0.123,0.017 0.129,0.008 0.135,0.002 0.142,0.003 0.148,0.001 0.155,0.001 0.161,0.006 0.168,0.001 0.174,0.001 0.181,0.001 0.187,0.002 0.194,0.014 0.200,0.020 0.206,0.000 0.213,0.016 0.219,0.006 0.226,0.011 0.232,0.017 0.239,0.008 0.245,0.005 0.252,0.016 0.258,0.008 0.265,0.002 0.271,0.006 0.277,0.005 0.284,0.002 0.290,0.002 0.297,0.000 0.303,0.001 0.310,0.005 0.316,0.000 0.323,0.002 0.329,0.019 0.335,0.000 0.342,0.002 0.348,0.000 0.355,0.008 0.361,0.000 0.368,0.020 0.374,0.004 0.381,0.007 0.387,0.000 0.394,0.016 0.400,0.003 0.406,0.011 0.413,0.005 0.419,0.001 0.426,0.001 0.432,0.000 0.439,0.004 0.445,0.005 0.452,0.009 0.458,0.004 0.465,0.002 0.471,0.003 0.477,0.011 0.484,0.010 0.490,0.001 0.497,0.000 0.503,0.002 0.510,0.029 0.516,0.000 0.523,0.005 0.529,0.011 0.535,0.004 0.542,0.000 0.548,0.011 0.555,0.003 0.561,0.007 0.568,0.003 0.574,0.019 0.581,0.016 0.587,0.004 0.594,0.012 0.600,0.012 0.606,0.001 0.613,0.010 0.619,0.016 0.626,0.001 0.632,0.000 0.639,0.008 0.645,0.016 0.652,0.020 0.658,0.004 0.665,0.013 0.671,0.005 0.677,0.000 0.684,0.015 0.690,0.006 0.697,0.003 0.703,0.000 0.710,0.015 0.716,0.008 0.723,0.011 0.729,0.019 0.735,0.004 0.742,0.013 0.748,0.004 0.755,0.002 0.761,0.001 0.768,0.006 0.774,0.000 0.781,0.005 0.787,0.012 0.794,0.010 0.800,0.004 0.806,0.006 0.813,0.014 0.819,0.011 0.826,0.011 0.832,0.000 0.839,0.013 0.845,0.005 0.852,0.001 0.858,0.000 0.865,0.009 0.871,0.001 0.877,0.007 0.884,0.016 0.890,0.011 0.897,0.019 0.903,0.012 0.910,0.009 0.916,0.005 0.923,0.003 0.929,0.005 0.935,0.007 0.942,0.008 0.948,0.012 0.955,0.010 0.961,0.005 0.968,0.013 0.974,0.014 0.981,0.018 0.987,0.007 0.994,0.000 0.997,0.000 0.990,0.006 0.991,0.013 0.985,0.019 0.997,0.026 0.997,0.032 0.995,0.039 0.992,0.045 1.000,0.052 0.999,0.058 1.000,0.065 0.998,0.071 0.999,0.077 0.986,0.084 0.999,0.090 0.987,0.097 0.999,0.103 0.999,0.110 0.986,0.116 1.000,0.123 1.000,0.129 1.000,0.135 1.000,0.142 0.998,0.148 0.999,0.155 1.000,0.161 1.000,0.168 0.993,0.174 1.000,0.181 0.999,0.187 0.995,0.194 0.988,0.200 0.993,0.206 0.992,0.213 0.993,0.219 0.990,0.226 0.989,0.232 1.000,0.239 1.000,0.245 0.994,0.252 0.996,0.258 0.996,0.265 0.991,0.271 1.000,0.277 0.993,0.284 0.997,0.290 0.997,0.297 0.999,0.303 0.999,0.310 0.995,0.316 0.995,0.323 0.988,0.329 0.999,0.335 0.992,0.342 1.000,0.348 0.994,0.355 1.000,0.361 0.989,0.368 0.986,0.374 0.999,0.381 0.990,0.387 0.999,0.394 0.999,0.400 1.000,0.406 0.997,0.413 1.000,0.419 0.993,0.426 0.995,0.432 0.997,0.439 0.992,0.445 0.999,0.452 0.998,0.458 0.998,0.465 1.000,0.471 0.988,0.477 1.000,0.484 1.000,0.490 0.990,0.497 0.990,0.503 0.997,0.510 0.997,0.516 1.000,0.523 1.000,0.529 0.996,0.535 0.999,0.542 1.000,0.548 0.988,0.555 1.000,0.561 0.998,0.568 0.992,0.574 0.992,0.581 1.000,0.587 0.992,0.594 0.995,0.600 0.994,0.606 0.987,0.613 0.990,0.619 0.995,0.626 0.991,0.632 0.996,0.639 0.995,0.645 0.990,0.652 0.994,0.658 0.998,0.665 1.000,0.671 0.991,0.677 0.998,0.684 0.997,0.690 0.999,0.697 0.995,0.703 0.998,0.710 0.990,0.716 0.995,0.723 0.995,0.729 0.991,0.735 0.997,0.742 0.996,0.748 0.992,0.755 0.992,0.761 0.992,0.768 0.988,0.774 0.995,0.781 0.995,0.787 0.999,0.794 0.999,0.800 0.997,0.806 0.996,0.813 0.988,0.819 1.000,0.826 0.998,0.832 0.992,0.839 0.997,0.845 0.989,0.852 1.000,0.858 0.991,0.865 0.997,0.871 0.995,0.877 1.000,0.884 0.998,0.890 0.990,0.897 0.992,0.903 0.995,0.910 0.997,0.916 1.000,0.923 0.993,0.929 0.997,0.935 0.992,0.942 0.994,0.948 0.998,0.955 0.989,0.961 1.000,0.968 0.986,0.974 1.000,0.981 0.986,0.987 0.995,0.994 1.000,0.984 0.994,0.996 0.987,0.995 0.981,0.994 0.974,1.000 0.968,0.979 0.961,0.997 0.955,0.990 0.948,0.992 0.942,0.986 0.935,0.988 0.929,0.999 0.923,0.997 0.916,0.984 0.910,0.995 0.903,0.999 0.897,0.997 0.890,1.000 0.884,0.999 0.877,1.000 0.871,0.992 0.865,0.986 0.858,0.985 0.852,0.993 0.845,1.000 0.839,0.999 0.832,0.988 0.826,0.995 0.819,0.992 0.813,0.999 0.806,0.999 0.800,0.994 0.794,1.000 0.787,0.997 0.781,0.990 0.774,0.992 0.768,0.999 0.761,0.990 0.755,0.995 0.748,0.990 0.742,0.997 0.735,0.995 0.729,0.999 0.723,0.988 0.716,0.990 0.710,1.000 0.703,0.993 0.697,0.988 0.690,0.986 0.684,0.994 0.677,0.994 0.671,0.986 0.665,0.992 0.658,0.984 0.652,0.981 0.645,0.981 0.639,0.999 0.632,0.999 0.626,0.993 0.619,0.990 0.613,0.999 0.606,0.995 0.600,1.000 0.594,0.986 0.587,0.993 0.581,0.999 0.574,0.999 0.568,0.992 0.561,0.986 0.555,1.000 0.548,0.993 0.542,0.989 0.535,0.986 0.529,0.985 0.523,1.000 0.516,0.988 0.510,0.993 0.503,0.988 0.497,0.999 0.490,0.985 0.484,0.999 0.477,0.982 0.471,0.988 0.465,0.997 0.458,0.986 0.452,0.986 0.445,0.992 0.439,0.991 0.432,0.997 0.426,0.995 0.419,0.996 0.413,0.989 0.406,0.988 0.400,0.999 0.394,1.000 0.387,0.993 0.381,0.999 0.374,0.998 0.368,0.986 0.361,0.997 0.355,0.998 0.348,1.000 0.342,0.993 0.335,1.000 0.329,0.989 0.323,0.989 0.316,0.994 0.310,0.995 0.303,0.982 0.297,1.000 0.290,0.976 0.284,0.982 0.277,0.997 0.271,0.993 0.265,0.997 0.258,0.996 0.252,0.987 0.245,0.997 0.239,0.998 0.232,0.992 0.226,0.986 0.219,0.999 0.213,0.989 0.206,0.999 0.200,1.000 0.194,0.998 0.187,0.987 0.181,0.998 0.174,1.000 0.168,0.995 0.161,0.998 0.155,1.000 0.148,1.000 0.142,0.994 0.135,1.000 0.129,1.000 0.123,0.976 0.116,0.986 0.110,0.995 0.103,1.000 0.097,0.994 0.090,0.991 0.084,0.989 0.077,0.995 0.071,0.988 0.065,0.994 0.058,0.986 0.052,0.997 0.045,0.985 0.039,0.986 0.032,0.996 0.026,0.998 0.019,0.988 0.013,0.995 0.006,0.999 0.010,1.000 0.011,0.994 0.009,0.987 0.001,0.981 0.003,0.974 0.013,0.968 0.002,0.961 0.006,0.955 0.000,0.948 0.003,0.942 0.004,0.935 0.012,0.929 0.014,0.923 0.008,0.916 0.002,0.910 0.011,0.903 0.013,0.897 0.000,0.890 0.003,0.884 0.005,0.877 0.001,0.871 0.001,0.865 0.009,0.858 0.001,0.852 0.005,0.845 0.000,0.839 0.003,0.832 0.014,0.826 0.000,0.819 0.000,0.813 0.012,0.806 0.013,0.800 0.004,0.794 0.001,0.787 0.001,0.781 0.008,0.774 0.005,0.768 0.003,0.761 0.007,0.755 0.000,0.748 0.002,0.742 0.012,0.735 0.012,0.729 0.004,0.723 0.009,0.716 0.012,0.710 0.004,0.703 0.000,0.697 0.000,0.690 0.007,0.684 0.002,0.677 0.004,0.671 0.000,0.665 0.013,0.658 0.001,0.652 0.006,0.645 0.006,0.639 0.002,0.632 0.001,0.626 0.005,0.619 0.002,0.613 0.000,0.606 0.000,0.600 0.000,0.594 0.012,0.587 0.001,0.581 0.013,0.574 0.006,0.568 0.014,0.561 0.003,0.555 0.001,0.548 0.000,0.542 0.006,0.535 0.007,0.529 0.007,0.523 0.012,0.516 0.000,0.510 0.006,0.503 0.007,0.497 0.013,0.490 0.001,0.484 0.013,0.477 0.000,0.471 0.005,0.465 0.002,0.458 0.004,0.452 0.000,0.445 0.002,0.439 0.002,0.432 0.003,0.426 0.002,0.419 0.001,0.413 0.000,0.406 0.003,0.400 0.015,0.394 0.011,0.387 0.000,0.381 0.006,0.374 0.000,0.368 0.002,0.361 0.015,0.355 0.002,0.348 0.000,0.342 0.005,0.335 0.005,0.329 0.004,0.323 0.013,0.316 0.004,0.310 0.002,0.303 0.001,0.297 0.005,0.290 0.008,0.284 0.004,0.277 0.002,0.271 0.001,0.265 0.011,0.258 0.015,0.252 0.005,0.245 0.008,0.239 0.002,0.232 0.000,0.226 0.000,0.219 0.006,0.213 0.013,0.206 0.007,0.200 0.007,0.194 0.011,0.187 0.003,0.181 0.003,0.174 0.001,0.168 0.010,0.161 0.007,0.155 0.004,0.148 0.009,0.142 0.012,0.135 0.000,0.129 0.001,0.123 0.003,0.116 0.008,0.110 0.001,0.103 0.003,0.097 0.007,0.090 0.001,0.084 0.007,0.077 0.000,0.071 0.003,0.065 0.006,0.058 0.011,0.052 0.004,0.045 0.007,0.039 0.007,0.032 0.006,0.026 0.003,0.019 0.002,0.013 0.000,0.006"/></clipPath>
+<symbol viewBox="0 0 24 24" id="gh"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.58 22c.57.1.77-.25.77-.55v-2.1c-3.16.68-3.82-1.34-3.82-1.34-.52-1.31-1.27-1.66-1.27-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.11-.74.4-1.24.73-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.05-.11-.29-.51-1.44.11-3 0 0 .95-.31 3.12 1.16a10.8 10.8 0 0 1 5.68 0c2.16-1.47 3.11-1.16 3.11-1.16.62 1.56.23 2.71.11 3 .73.8 1.17 1.81 1.17 3.05 0 4.36-2.66 5.32-5.18 5.6.41.36.77 1.05.77 2.12v3.1c0 .31.21.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="in"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.5 8h3v10h-3zM6 4a1.8 1.8 0 1 0 0 3.6A1.8 1.8 0 0 0 6 4Zm4 5h3v1.45c.55-.9 1.48-1.74 3.14-1.74 3.28 0 3.86 2.07 3.86 4.78V19h-3.1v-5c0-1.2 0-2.64-1.66-2.64s-2.1 1.25-2.1 2.55V19H10Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="chat"><path d="M4 18a9.6 9.6 0 1 1 3.6 2.5L2 22Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.6"/></symbol>
+<symbol viewBox="0 0 40 40" id="spark"><path stroke="currentColor" stroke-width="7" d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6"/></symbol>
+<symbol viewBox="0 0 24 24" id="play"><path d="M6 3v18l14-9Z" fill="currentColor"/></symbol>
+<symbol viewBox="0 0 24 24" id="plus"><path d="M12 3v18M3 12h18"/></symbol>
+</defs></svg>
+<a class="skip" href="#projetos">Pular para os projetos</a>
+<header id="inicio" class="wrap">
+<a class="logo" href="#inicio" aria-label="Gabriel Sacilotto, início"><img src="atlas/gs.svg" width="78" height="41" alt="GS"></a>
+<nav aria-label="Navegação principal" id="nav"><a href="#inicio" aria-current="location">Início</a><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#sobre">Sobre mim</a></nav>
+<a class="pill dark talk" href="#contato">Vamos conversar <svg><use href="#chat"/></svg></a>
+<button class="menu" aria-controls="nav" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<main>
+<section class="hero wrap" aria-label="Apresentação">
+<div class="copy">
+<div class="tag"><svg><use href="#spark"/></svg> AI-Native Product Builder</div>
+<h1><img src="atlas/nome.svg" width="700" height="284" alt="Gabriel Sacilotto">
+<svg class="rays" viewBox="0 0 100 94" aria-hidden="true"><path d="M12 59 23 7 36 9 19 63ZM30 66 77 15 85 25 35 72ZM40 80 96 66 97 78 42 87Z"/></svg></h1>
+<p>Sou <strong>generalista por escolha</strong>. Junto produto, design e código pra tirar ideias do papel com IA.</p>
+<div class="actions"><a class="pill dark" href="#projetos"><svg viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2ZM2 10h20"/></svg>Ver projetos</a>
+<a href="https://github.com/gabriel-sacilottoo" class="round" aria-label="GitHub" target="_blank" rel="noopener"><svg><use href="#gh"/></svg></a>
+<a href="https://www.linkedin.com/in/gabriel-sacilotto-819343365/" class="round" aria-label="LinkedIn" target="_blank" rel="noopener"><svg><use href="#in"/></svg></a>
+</div></div>
+<div class="playground">
+<div class="art" aria-hidden="true">
+<div class="paper"></div><div class="sun"></div><i class="dots one"></i><i class="dots two"></i>
+<svg class="orbit" viewBox="0 0 600 600"><path d="M94 392C-48 422 89 281 269 205S642 95 565 167 201 386 95 397Q73 401 56 393"/></svg>
+<img class="portrait" src="atlas/gabriel.webp" width="940" height="940" alt="" fetchpriority="high">
+<canvas width="114" height="114" class="pixel"></canvas>
+<svg class="doodle" viewBox="0 0 600 600">
+<path stroke="#131310" stroke-width="5" d="M98 138q-2 43 31 51-39-1-48 41 5-44-31-52 42 3 48-40Zm-48 66q0 18 13 21-17-1-21 16 1-16-13-20 16 1 21-17Z"/>
+<path stroke="#131310" stroke-width="3.5" d="M483 67q51-12 39 22c-10 23-39 9-16-3q23-10 46 48m-21-9 22 11 1-24"/>
+<path stroke="var(--orange)" stroke-width="7" d="M61 501q-35-56-18-56t41 58q-15-64 3-60t23 72q9-77 26-53t6 61"/>
+</svg>
+<span class="note">esse sou eu!</span>
+<svg class="cursor" viewBox="0 0 38 44"><path fill="#131310" stroke="#f9f6e9" stroke-width="2.5" d="M3 3h5v5h5v5h5v5h5v5h5v5h5v5H22l6 8h-9l-5-9-6 6H3Z"/><path fill="var(--orange)" d="M7 12h3v5h5v5h5v5h-7l-6 5Z"/></svg>
+<svg class="burst" viewBox="0 0 60 60"><path stroke-width="9" d="M0 30h60M30 0v60M9 9l42 42M9 51 51 9"/></svg>
+</div>
+<div class="switcher"><span>Troque o estilo</span>
+<svg viewBox="0 0 54 28" aria-hidden="true"><path d="M2 10Q31 31 50 8m-15 1 16-3-4 14"/></svg>
+<div class="options" role="group" aria-label="Estilo do retrato">
+<button data-style="colagem" title="Colagem" aria-label="Colagem" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m3 5 13-3 3 13-13 3Z" fill="currentColor"/><path d="m9 8 13 2-2 12-13-2Z" fill="var(--button)"/><path d="m9 15 3-2 3 3 3-2 2 2"/></svg></button>
+<button data-style="pixel" title="Pixel art" aria-label="Pixel art" aria-pressed="false"><svg viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M5 2h2v3H5zM17 2h2v3h-2zM7 5h2v2h6V5h2v2h2v2h2v2h2v7h-2v-5h-2v5H5v-5H3v5H1v-7h2V9h2V7h2zm0 5v3h3v-3zm7 0v3h3v-3zM5 18h3v2H5zm11 0h3v2h-3z"/></svg></button>
+<button data-style="duotone" title="Duotone" aria-label="Duotone" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg></button>
+<button data-style="gradiente" title="Gradiente" aria-label="Gradiente" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2c0 7 3 10 10 10-7 0-10 3-10 10 0-7-3-10-10-10 7 0 10-3 10-10ZM19 1v5m-2.5-2.5h5M4 16v6m-3-3h6"/></svg></button>
+</div></div></div>
+</section>
+<div class="band"><div><span>Produto</span><span>IA aplicada</span><span>Design</span><span>Automação</span><span>Engenharia</span><span>Branding</span></div></div>
+<section class="wrap section" id="projetos">
+<h2>Projetos <em>selecionados</em></h2>
+<article class="feature">
+<div class="feature-media">
+<img class="cover" src="atlas/forseti.webp" width="1360" height="765" alt="Identidade da Forseti sobre um centro de distribuição" loading="lazy">
+<div class="demo" hidden>
+<div class="order">Pedido 3526 · Simulação</div>
+<div class="sources"><div>Nota fiscal<b>20 jan</b></div><div>Planilha do CD<b>25 jan</b></div></div>
+<p class="result" aria-live="polite">Duas datas para a mesma entrega. Qual delas vale?</p>
+<button class="pill dark reconcile">Comparar fontes</button>
+</div>
+<a class="screen" href="atlas/torre.webp" target="_blank" rel="noopener" hidden><img src="atlas/torre.webp" width="1415" height="970" loading="lazy" alt="Ampliar captura da torre da Forseti com os dados divergentes e as tarefas abertas"></a>
+<div class="segments" role="group" aria-label="Explorar a Forseti"><button aria-pressed="true">Capa</button><button aria-pressed="false">Simular pedido</button><button aria-pressed="false">Interface</button></div>
+</div>
+<div class="feature-copy">
+<div class="eyebrow">Logística B2B / HackBrasil</div>
+<h3>Forseti</h3>
+<p>O caminhão já saiu. A nota fiscal diz uma coisa, a planilha do cliente diz outra e alguém precisa ligar pra descobrir quando a carga chega.</p>
+<p>Na Fenatran, fui ouvir quem vive essa rotina. Com o time da The Foundry, ajudei a transformar as conversas em um MVP que cruza documentos e mensagens, aponta divergências e distribui tarefas.</p>
+<p>Também trabalhei no posicionamento, na identidade visual e no vídeo de apresentação.</p>
+<a class="inline" href="https://github.com/gabriel-sacilottoo/forseti" target="_blank" rel="noopener"><svg><use href="#gh"/></svg> Código do site da Forseti</a>
+</div>
+</article>
+<div class="cases">
+<details name="work"><summary><b>Recova</b><span>IA para e-commerce</span><small>3º lugar · Deco</small><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Quando a busca volta vazia</h3><p>Uma pessoa busca um tênis preto até R$ 300. A loja tem opções, mas o catálogo usa outros termos. A Recova avalia a qualidade da busca e só sugere substitutos que respeitem as restrições de quem compra.</p></div>
+<div><h3>Minha parte</h3><p>Com o Patrick Passos, desenvolvi o projeto para o Agents for Commerce. Cuidei do posicionamento, da marca, dos requisitos, da validação e do pitch.</p>
+<a class="inline" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=hMIVa07jRxY"><svg><use href="#play"/></svg>Ver pitch e demo</a></div></div>
+</details>
+<details name="work"><summary><b>LegislAI</b><span>Participação cidadã</span><small>3º lugar · Devs de Impacto</small><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Mudamos de ideia no caminho</h3><p>Começamos com um mapa de denúncias e acabamos construindo uma ferramenta de IA pra aproximar jovens das discussões sobre projetos de lei. Ficamos em terceiro entre 33 projetos e recebemos um convite pra apresentar em Brasília.</p></div>
+<div><h3>Minha parte</h3><p>Aprendi UI e UX enquanto desenhava as telas. Também pesquisei APIs e trabalhei na comunicação da proposta. O desafio era fazer uma discussão legislativa ter sentido pra quem nunca acompanhou uma votação.</p>
+<a class="inline" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GMLLz1eXjqo"><svg><use href="#play"/></svg>Ver demonstração</a></div></div>
+</details>
+<details name="work"><summary><b>IndieSquad</b><span>Agentes de IA</span><small>Protótipo independente</small><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Uma equipe dentro de um Kanban</h3><p>Queria saber se dava pra coordenar agentes de pesquisa, escrita, design e redes sociais como uma equipe de produção de conteúdo. O protótipo mostra quem recebeu cada tarefa e quantos tokens ela consumiu.</p></div>
+<div><h3>Minha parte</h3><p>Estruturei o fluxo de tarefas em PHP com Supabase, um registro de agentes e um contador de tokens. Dei à interface a cara de um RPG, com guilda, missões e personagens.</p></div></div>
+</details>
+</div>
+</section>
+<section id="trajetoria" class="history">
+<div class="wrap section">
+<div><span class="eyebrow">Trajetória</span><h2>Aprendi<br>fazendo<span>.</span></h2><span class="scribble">E errando também.</span></div>
+<div class="timeline">
+<article><span>2024 – 2025</span><h3>Neo Takumi</h3><p>Cofundei um e-commerce de periféricos com amigos. Criei páginas de produto, montei o Kanban e escrevi tutoriais pro time. Tivemos clientes, vendas e uma parceria com o Juventus-SP. A empresa acabou fechando.</p></article>
+<article><span>2025</span><h3>Escola 5.0</h3><p>Fui um dos primeiros funcionários e fiz de tudo um pouco. Vendi, treinei a equipe comercial, desenhei processos e preparei materiais didáticos. Era comum descobrir um problema falando com um cliente e já voltar pra ajustar o fluxo.</p></article>
+<article><span>2025 – 2026</span><h3>Três pódios em hackathons</h3><p>Além da Recova e do LegislAI, cheguei à final do Adapta + Skip com o Patrick e o Tarug. Entre 100 times, quatro passaram. Ficamos em 2º na primeira etapa e em 3º na segunda. Entregamos o vídeo e a demo às 23h59.</p><a class="inline" target="_blank" rel="noopener" href="https://youtu.be/o9ZL2KRRJ4s"><svg><use href="#play"/></svg>Ver demo do desafio</a></article>
+<article><span>2026</span><h3>Wave e HackBrasil</h3><p>Entrei na Comunidade Wave do Inteli e recebi mentoria individual. No HackBrasil, a submissão da Forseti ficou salva como rascunho e não entrou na avaliação. Foi frustrante. Depois do prazo, seguimos pesquisando o problema.</p></article>
+</div>
+</div></section>
+<section class="wrap section about" id="sobre">
+<figure><img src="atlas/noite.webp" alt="Gabriel Sacilotto, de óculos, olhando para o alto à noite" width="720" height="960" loading="lazy"><figcaption>Eu, fora dos pixels.</figcaption></figure>
+<div><span class="eyebrow">Sobre mim</span><h2>Por que<br>generalista?</h2>
+<p>Fiz técnico em Marketing na ETEC Martin Luther King. Quando fui montar uma empresa com amigos, precisei entender de venda, operação e tecnologia. Fui aprendendo uma coisa pra conseguir fazer a próxima.</p>
+<p>Hoje, o que eu mais gosto é acompanhar a mesma pergunta de ponta a ponta. Ouvir alguém explicar o problema, desenhar uma tela, escrever código e voltar pra mostrar o que saiu.</p>
+<p>Quero criar uma startup. Em 2027, também quero trabalhar com uma equipe pequena, perto dos usuários e das decisões de produto, construindo software com IA.</p></div>
+</section>
+</main>
+<footer id="contato">
+<div class="wrap"><div class="outro"><div><span class="eyebrow">Produto e IA · 2027</span><h2>Vamos conversar?</h2></div>
+<div class="actions"><a class="pill dark" href="https://www.linkedin.com/in/gabriel-sacilotto-819343365/" target="_blank" rel="noopener"><svg><use href="#in"/></svg>LinkedIn</a>
+<a class="pill" href="https://github.com/gabriel-sacilottoo" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>GitHub</a></div></div>
+<div class="bottom"><a class="logo" href="#inicio" aria-label="Voltar ao início"><img src="atlas/gs.svg" width="78" height="41" alt="GS"></a><span>Gabriel Sacilotto · São Paulo, Brasil</span><a href="#inicio">Voltar ao topo</a></div></div></footer>
+</body></html>

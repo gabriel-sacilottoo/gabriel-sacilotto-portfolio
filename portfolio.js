@@ -22,11 +22,45 @@ function buildPixel(){
 }
 if (portrait.complete && portrait.naturalWidth) buildPixel();
 else portrait.addEventListener('load',buildPixel);
-for (const button of all('[data-style]')) button.onclick=()=>{
-  all('[data-style]').forEach(el=>el.setAttribute('aria-pressed',el===button));
+const modes=all('[data-style]');
+const cycle=$('.cycle');
+let paused=reduce.matches, visible=false, idleTimer, holdUntil=0;
+function showMode(button){
+  modes.forEach(el=>el.setAttribute('aria-pressed',el===button));
   document.documentElement.dataset.mode=button.dataset.style;
-  if(!reduce.matches) art.animate([{transform:'scale(.95) rotate(-2deg)',opacity:.4},{transform:'none',opacity:1}],{duration:360,easing:'ease-out'});
+  if(!reduce.matches) art.animate([{transform:'scale(.96) rotate(-2deg)',opacity:.65},{transform:'none',opacity:1}],{duration:360,easing:'ease-out'});
+}
+function schedule(){
+  clearTimeout(idleTimer);
+  if(paused || !visible || document.hidden || !portrait.naturalWidth)return;
+  idleTimer=setTimeout(()=>{
+    const current=modes.findIndex(b=>b.dataset.style===document.documentElement.dataset.mode);
+    showMode(modes[(current+1)%modes.length]);
+    schedule();
+  },Math.max(4400,holdUntil-Date.now()));
+}
+function setPaused(value){
+  paused=value;
+  cycle.title=paused?'Iniciar troca automática':'Pausar troca automática';
+  cycle.setAttribute('aria-label',cycle.title);
+  cycle.innerHTML=paused?'<svg><use href="#play"/></svg>':'<svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg>';
+  schedule();
+}
+for (const button of modes)button.onclick=()=>{
+  showMode(button);
+  holdUntil=Date.now()+10000;
+  schedule();
 };
+cycle.onclick=()=>setPaused(!paused);
+setPaused(paused);
+reduce.addEventListener('change',event=>setPaused(event.matches));
+new IntersectionObserver(([entry])=>{
+  visible=entry.intersectionRatio>=.45;
+  schedule();
+},{threshold:[0,.45]}).observe(art);
+portrait.addEventListener('load',schedule);
+for(const event of ['pointermove','pointerdown','keydown','scroll','visibilitychange'])
+  document.addEventListener(event,schedule,{passive:true});
 art.onpointermove=e=>{
   if(reduce.matches||e.pointerType==='touch')return;
   const box=art.getBoundingClientRect();
@@ -43,19 +77,6 @@ menu.onclick=()=>toggleMenu(menu.getAttribute('aria-expanded')==='false');
 document.addEventListener('click',e=>{if(!menu.contains(e.target))toggleMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('header.open')){toggleMenu(false);menu.focus()}});
 
-const stages=[
-  ['Duas datas para a mesma entrega. Qual delas vale?', 'Comparar fontes'],
-  ['A planilha prevê 5 dias a mais. A nova data ainda precisa de confirmação.', 'Pedir confirmação'],
-  ['O centro de distribuição confirmou o dia 25. Falta alinhar a mudança com o cliente.', 'Criar tarefa'],
-  ['Tarefa do fornecedor criada. Avisar o cliente e confirmar a nova janela de entrega.', 'Reiniciar simulação']
-];
-let stepIndex=0;
-$('.reconcile').onclick=()=>{
-  stepIndex=(stepIndex+1)%stages.length;
-  $('.demo').dataset.step=stepIndex;
-  $('.result').textContent=stages[stepIndex][0];
-  $('.reconcile').textContent=stages[stepIndex][1];
-};
 const panels = all('.feature-media > :not(.segments)');
 all('.segments button').forEach((button,i)=>{
   button.onclick=()=>{
@@ -69,14 +90,31 @@ all('.segments button').forEach((button,i)=>{
 for (const film of all('.film')) {
   const movie=film.querySelector('video');
   const start=film.querySelector('.filmStart');
+  const fallback=film.querySelector('.filmFallback');
+  function unavailable(){
+    if(!fallback){movie.controls=true;return}
+    movie.hidden=start.hidden=true;
+    fallback.hidden=false;
+  }
+  movie.addEventListener('error',unavailable);
   movie.controls=false;
-  movie.addEventListener('play',()=>{start.hidden=true;movie.controls=true});
+  movie.addEventListener("play",()=>{
+    all(".film video").forEach(other=>{if(other!==movie)other.pause()});
+    start.hidden=true;movie.controls=true;
+  });
   movie.addEventListener('ended',()=>{start.hidden=false;movie.controls=false});
   start.onclick=async ()=>{
     start.hidden=true;
-    try {await movie.play();movie.focus()} catch {movie.controls=true;}
+    try {await movie.play();movie.focus()} catch {if(movie.error)unavailable();else movie.controls=true;}
   };
 }
+const thumbnail=$('.video-cover img');
+function recoverPoster(){
+  if(thumbnail.src.includes('maxresdefault'))thumbnail.src=thumbnail.src.replace('maxresdefault','hqdefault');
+  else if(thumbnail.src.includes('ytimg.com'))thumbnail.src='acervo/recova-tela.webp';
+}
+thumbnail.addEventListener('error',recoverPoster);
+if(thumbnail.complete&&!thumbnail.naturalWidth)recoverPoster();
 const viewer=$('#viewer'), stage=$('#stage'), title=$('#mediaTitle'), counter=$('#counter');
 let gallery=[],index=0;
 function showImage(n){
@@ -90,7 +128,7 @@ function showImage(n){
   stage.replaceChildren(image);
 }
 function showMedia(link){
-  all('.film video').forEach(v=>v.pause());
+  all('video').forEach(v=>v.pause());
   const {yt,clip,label}=link.dataset;
   const photo=!!link.dataset.gallery;
   $('.outside').hidden=!yt;

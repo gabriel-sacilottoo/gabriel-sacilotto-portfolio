@@ -11,6 +11,7 @@
 <link rel="icon" href="atlas/gs.svg">
 <link rel="preload" href="atlas/gabriel.webp" as="image">
 <link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="projetos.css">
 <script defer src="portfolio.js"></script>
 </head>
 <body>
@@ -70,9 +71,17 @@
 <div class="band"><div><span>Produto</span><span>IA aplicada</span><span>Design</span><span>Automação</span><span>Engenharia</span><span>Branding</span></div></div>
 <section class="wrap section" id="projetos">
 <h2>Projetos <em>selecionados</em></h2>
-<article class="feature">
+<div role="navigation" class="chapters" aria-label="Índice de projetos"><a href="#forseti">Forseti</a><a href="#adapta">Adapta + Skip</a><a href="#recova">Recova</a><a href="#legislai">LegislAI</a><a href="#laboratorio">Laboratório</a><a href="#neo">Neo Takumi</a><a href="#escola">Escola 5.0</a></div>
+<article id="forseti" class="feature">
 <div class="feature-media">
-<img class="cover" src="atlas/forseti.webp" width="1360" height="765" alt="Identidade da Forseti sobre um centro de distribuição" loading="lazy">
+<div class="film">
+<video controls playsinline preload="none" poster="atlas/forseti.webp" src="acervo/forseti-pitch.mp4" aria-label="Pitch da Forseti"></video>
+<button class="filmStart"><svg><use href="#play"/></svg> Assistir ao pitch · 2:53</button>
+</div>
+<div class="film" hidden>
+<video controls playsinline preload="none" poster="acervo/capa-demo.webp" src="acervo/forseti-demo.mp4" aria-label="Demonstração da Forseti"></video>
+<button class="filmStart"><svg><use href="#play"/></svg> Assistir à demo · 2:22</button>
+</div>
 <div class="demo" hidden>
 <div class="order">Pedido 3526 · Simulação</div>
 <div class="sources"><div>Nota fiscal<b>20 jan</b></div><div>Planilha do CD<b>25 jan</b></div></div>
@@ -80,44 +89,110 @@
 <button class="pill dark reconcile">Comparar fontes</button>
 </div>
 <a class="screen" href="atlas/torre.webp" target="_blank" rel="noopener" hidden><img src="atlas/torre.webp" width="1415" height="970" loading="lazy" alt="Ampliar captura da torre da Forseti com os dados divergentes e as tarefas abertas"></a>
-<div class="segments" role="group" aria-label="Explorar a Forseti"><button aria-pressed="true">Capa</button><button aria-pressed="false">Simular pedido</button><button aria-pressed="false">Interface</button></div>
+
+<div class="segments" role="group" aria-label="Explorar a Forseti"><button aria-pressed="true">Pitch</button><button aria-pressed="false">Demo</button><button aria-pressed="false">Simular pedido</button><button aria-pressed="false">Interface</button></div>
 </div>
 <div class="feature-copy">
 <div class="eyebrow">Logística B2B / HackBrasil</div>
 <h3>Forseti</h3>
-<p>O caminhão já saiu. A nota fiscal diz uma coisa, a planilha do cliente diz outra e alguém precisa ligar pra descobrir quando a carga chega.</p>
-<p>Na Fenatran, fui ouvir quem vive essa rotina. Com o time da The Foundry, ajudei a transformar as conversas em um MVP que cruza documentos e mensagens, aponta divergências e distribui tarefas.</p>
-<p>Também trabalhei no posicionamento, na identidade visual e no vídeo de apresentação.</p>
+<p>Quando uma carga atrasa, quem descobre primeiro? A equipe que acompanha a entrega ou o cliente esperando na doca?</p>
+<p>Fui à Fenatran com a The Foundry pra ouvir quem opera essa rotina. A pista que mais me interessou estava nas informações que as empresas já tinham. A nota fiscal, a planilha e as mensagens contavam versões diferentes do mesmo pedido.</p>
+<p>Ajudei a definir o problema, o recorte do MVP e a identidade da Forseti. Também trabalhei no roteiro, na apresentação e na edição do pitch.</p>
 <a class="inline" href="https://github.com/gabriel-sacilottoo/forseti" target="_blank" rel="noopener"><svg><use href="#gh"/></svg> Código do site da Forseti</a>
 </div>
 </article>
-<div class="cases">
-<details name="work"><summary><b>Recova</b><span>IA para e-commerce</span><small>3º lugar · Deco</small><i><svg><use href="#plus"/></svg></i></summary>
-<div class="detail"><div><h3>Quando a busca volta vazia</h3><p>Uma pessoa busca um tênis preto até R$ 300. A loja tem opções, mas o catálogo usa outros termos. A Recova avalia a qualidade da busca e só sugere substitutos que respeitem as restrições de quem compra.</p></div>
-<div><h3>Minha parte</h3><p>Com o Patrick Passos, desenvolvi o projeto para o Agents for Commerce. Cuidei do posicionamento, da marca, dos requisitos, da validação e do pitch.</p>
-<a class="inline" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=hMIVa07jRxY"><svg><use href="#play"/></svg>Ver pitch e demo</a></div></div>
+<details class="notebook"><summary><b>Da entrevista ao produto</b><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Uma entrega, duas datas</h3><p>Na simulação, a nota fiscal aponta o dia 20 e a planilha do centro de distribuição aponta o dia 25. Escolher a data mais recente e sobrescrever a outra esconderia a divergência.</p><p>O MVP mantém a origem de cada dado e abre uma tarefa de confirmação. Na demo, dá pra acompanhar a passagem do e-mail pro WhatsApp e ver onde a operação precisa aprovar uma ação.</p></div>
+<div><h3>O que deu errado</h3><p>No HackBrasil, preenchemos a entrega, mas ela ficou salva como rascunho. Ficamos fora da avaliação. Foi frustrante depois de tanto trabalho em cima do produto e do vídeo.</p><p>Depois do prazo, seguimos investigando em que tipo de operação esse desencontro de informação dói mais.</p></div></div>
 </details>
-<details name="work"><summary><b>LegislAI</b><span>Participação cidadã</span><small>3º lugar · Devs de Impacto</small><i><svg><use href="#plus"/></svg></i></summary>
-<div class="detail"><div><h3>Mudamos de ideia no caminho</h3><p>Começamos com um mapa de denúncias e acabamos construindo uma ferramenta de IA pra aproximar jovens das discussões sobre projetos de lei. Ficamos em terceiro entre 33 projetos e recebemos um convite pra apresentar em Brasília.</p></div>
-<div><h3>Minha parte</h3><p>Aprendi UI e UX enquanto desenhava as telas. Também pesquisei APIs e trabalhei na comunicação da proposta. O desafio era fazer uma discussão legislativa ter sentido pra quem nunca acompanhou uma votação.</p>
-<a class="inline" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GMLLz1eXjqo"><svg><use href="#play"/></svg>Ver demonstração</a></div></div>
-</details>
-<details name="work"><summary><b>IndieSquad</b><span>Agentes de IA</span><small>Protótipo independente</small><i><svg><use href="#plus"/></svg></i></summary>
-<div class="detail"><div><h3>Uma equipe dentro de um Kanban</h3><p>Queria saber se dava pra coordenar agentes de pesquisa, escrita, design e redes sociais como uma equipe de produção de conteúdo. O protótipo mostra quem recebeu cada tarefa e quantos tokens ela consumiu.</p></div>
-<div><h3>Minha parte</h3><p>Estruturei o fluxo de tarefas em PHP com Supabase, um registro de agentes e um contador de tokens. Dei à interface a cara de um RPG, com guilda, missões e personagens.</p></div></div>
-</details>
-</div>
 </section>
+
+<section class="summit" id="adapta"><div class="wrap section">
+<div class="eyebrow">Adapta + Skip / São Paulo · 2026</div>
+<h2>Da bancada <em>ao palco</em></h2>
+<div class="summit-layout">
+<div class="album">
+<button type="button" class="shot adapta-palco" data-gallery="Adapta" data-caption="Apresentando a Harmoza no Adapta Summit" aria-label="Ampliar imagem. Apresentando a Harmoza no Adapta Summit"><img alt="Apresentando a Harmoza no Adapta Summit" loading="lazy" src="acervo/adapta-palco.webp"></button><button type="button" class="shot adapta-bancada" data-gallery="Adapta" data-caption="A bancada de trabalho durante o desafio" aria-label="Ampliar imagem. A bancada de trabalho durante o desafio"><img alt="A bancada de trabalho durante o desafio" loading="lazy" src="acervo/adapta-bancada.webp"></button><button type="button" class="shot adapta-harmoza" data-gallery="Adapta" data-caption="A proposta da Harmoza no telão" aria-label="Ampliar imagem. A proposta da Harmoza no telão"><img alt="A proposta da Harmoza no telão" loading="lazy" src="acervo/adapta-harmoza.webp"><span>Ver as 7 fotos</span></button><button type="button" class="shot adapta-demo" data-gallery="Adapta" data-caption="Demonstração do produto para a plateia" aria-label="Ampliar imagem. Demonstração do produto para a plateia"><img alt="Demonstração do produto para a plateia" loading="lazy" src="acervo/adapta-demo.webp"></button><button type="button" class="shot adapta-pitch" data-gallery="Adapta" data-caption="O pitch da final presencial" aria-label="Ampliar imagem. O pitch da final presencial"><img alt="O pitch da final presencial" loading="lazy" src="acervo/adapta-pitch.webp"></button><button type="button" class="shot adapta-final" data-gallery="Adapta" data-caption="No palco do Don’t Skip Challenge" aria-label="Ampliar imagem. No palco do Don’t Skip Challenge"><img alt="No palco do Don’t Skip Challenge" loading="lazy" src="acervo/adapta-final.webp"></button><button type="button" class="shot adapta-time" data-gallery="Adapta" data-caption="Bastidores do evento no Adapta Summit" aria-label="Ampliar imagem. Bastidores do evento no Adapta Summit"><img alt="Bastidores do evento no Adapta Summit" loading="lazy" src="acervo/adapta-time.webp"></button>
+</div>
+<div class="story">
+<h3>“Você ainda usa planilhas na sua empresa?”</h3>
+<p>Foi a pergunta que mais fiz no meu primeiro hackathon presencial. Eu, Patrick Passos e Rafael Tarug tínhamos dois dias no Adapta Summit pra entrevistar os participantes, construir uma solução e apresentar no palco.</p>
+<p>A gente trabalhava dentro de um aquário de vidro. Do lado de fora, os empreendedores contavam como dividiam a gestão entre Excel, WhatsApp e a memória de alguém da equipe.</p>
+<p>Daí nasceu a <b>Harmoza</b>. A proposta era importar a planilha, ouvir como a empresa trabalha e usar IA pra montar uma rotina visual com os dados dela. Fui a campo e apresentei a solução na final.</p>
+<p>De 100 times, quatro chegaram à final. Ficamos em <b>3º lugar</b>. Eu queria muito ganhar aquela viagem ao Vale do Silício. Ainda quero ir.</p>
+<a class="inline" href="https://pt.linkedin.com/posts/gabriel-sacilotto-819343365_voc%C3%AA-ainda-usa-planilhas-na-sua-empresa-activity-7490345862972452864-wzHU" target="_blank" rel="noopener"><svg><use href="#in"/></svg> O pitch que regravei depois da final</a>
+</div></div>
+<div class="qualifier"><img src="acervo/mascote.webp" alt="Mascote do Nem Migalhas" loading="lazy" width="180" height="180">
+<div><span class="eyebrow">Etapa online · 2º lugar</span><h3>Nem Migalhas</h3>
+<p>Antes do Summit, a gente atacou outro problema. Como um restaurante decide o que usar primeiro pra evitar desperdício? O protótipo cruzava estoque, validade, vendas e fichas técnicas. Entregamos a demo e o pitch às 23h59.</p></div>
+<div class="watch"><a class="pill dark" data-yt="jfdetTu7xDk" data-label="Nem Migalhas · Pitch" href="https://youtu.be/jfdetTu7xDk"><svg><use href="#play"/></svg>Ver pitch</a><a class="pill" data-yt="o9ZL2KRRJ4s" data-label="Nem Migalhas · Demo" href="https://youtu.be/o9ZL2KRRJ4s"><svg><use href="#play"/></svg>Ver demo</a></div></div>
+</div></section>
+
+<section class="wrap section duo" aria-label="Projetos de hackathons">
+<article id="recova">
+<div class="recova-poster poster">
+<img alt="Recova" src="acervo/recova.webp" loading="lazy">
+<button class="sample" data-clip="acervo/recova-busca.mp4" data-label="Recova · Gravação do protótipo sem áudio"><svg><use href="#play"/></svg>Busca no protótipo · 24 s</button>
+</div>
+<div class="eyebrow">3º lugar · Deco Agents for Commerce</div>
+<h3>Recova</h3>
+<p>Na nossa demo, a pessoa digita “tênis azul 300 reais” e a busca da loja não encontra nada. O agente entra na conversa, mostra alternativas e pergunta se ela tem uma preferência de modelo.</p>
+<p>O próprio teste mostra o risco. Entre as sugestões aparecem chinelos. A pergunta de produto que isso levanta é <b>quando vale a pena sugerir uma alternativa?</b></p>
+<p>Com Patrick Passos, trabalhei nos requisitos, na validação, na marca e no pitch. A proposta evoluiu pra avaliar a qualidade da busca e respeitar as restrições de quem compra antes de sugerir uma troca.</p>
+<div class="watch"><a class="pill dark" data-yt="hMIVa07jRxY" data-label="Recova · Pitch e demonstração" href="https://www.youtube.com/watch?v=hMIVa07jRxY"><svg><use href="#play"/></svg>Pitch e demo</a><a class="inline" href="https://github.com/gabriel-sacilottoo/Recova-landing-page" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>Site no GitHub</a></div>
+</article>
+<article id="legislai">
+<div class="poster civic" aria-hidden="true"><svg viewBox="0 0 640 360"><defs><pattern id="print" width="5" height="5" patternUnits="userSpaceOnUse"><circle fill="#fff" r="1.25" cx="2.5" cy="2.5"/></pattern></defs>
+<circle cx="345" cy="175" r="142" fill="#ff7828"/><path fill="url(#print)" d="M0 225 640 145v215H0Z"/>
+<g fill="#f6f3e5" stroke="#131310" stroke-width="4"><path d="m60 297 523-12 57 23v52H0v-45Z"/><path d="M280 298 269 83l41-12 6 228Zm51 0 5-228 42 15-7 212Z"/><path fill="#131310" d="m310 71 6 228 9-1-3-218Zm26-1-5 228h-7l3-216Z"/><path d="m77 284 493-8 44 22-585 9Z"/><path d="M87 282q59-128 179-2Zm297-66h180q-86 121-180 0Z"/><path d="M44 303h557v16H44Z"/></g>
+<g transform="rotate(-9 160 104)"><path fill="#131310" d="M66 47h177v88h-55l-39 39v-39H66Z"/><path d="M98 79h108M98 101h78" stroke="#f6f3e5" stroke-width="10"/></g>
+<path fill="none" stroke="#131310" stroke-width="10" d="m462 149 18-46m8 60 42-28m-28 55 44-2"/></svg></div>
+<div class="eyebrow">3º de 33 · Devs de Impacto</div>
+<h3>LegislAI</h3>
+<p>Começamos com um mapa de denúncias. No meio do hackathon, mudamos a pergunta. Como alguém que nunca acompanhou uma votação consegue entrar numa discussão sobre um projeto de lei?</p>
+<p>A equipe decidiu usar IA pra aproximar jovens do debate legislativo. Eu precisava descobrir quais informações estavam disponíveis por API e como apresentá-las sem exigir que o usuário conhecesse o processo inteiro.</p>
+<p>Aprendi UI e UX enquanto desenhava as telas e trabalhei na comunicação do projeto. Depois do terceiro lugar, recebemos um convite pra apresentar em Brasília.</p>
+<div class="watch"><a class="pill dark" data-yt="GMLLz1eXjqo" data-label="LegislAI · Demonstração" href="https://www.youtube.com/watch?v=GMLLz1eXjqo"><svg><use href="#play"/></svg>Ver demo</a><a class="pill" data-yt="VRn3es6G4zw" data-label="Devs de Impacto · Final" href="https://www.youtube.com/live/VRn3es6G4zw"><svg><use href="#play"/></svg>Ver final</a></div>
+</article>
+</section>
+
+<section id="laboratorio" class="wrap lab">
+<h2>Laboratório</h2>
+<details class="notebook"><summary><b>E-bookfy</b><small>Automação editorial</small><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Do rascunho ao PDF</h3><p>Eu queria transformar material que já existia em um e-book, sem precisar diagramar página por página. No meu primeiro desenho, um script em Python dividia o documento em partes. A dúvida era como encaixar o texto e as imagens no modelo.</p></div><div><h3>Por que manter um editor?</h3><p>A IA podia sugerir a estrutura e ainda errar uma quebra de página. No E-bookfy, trabalhei no fluxo de importação, nos modelos reutilizáveis e na revisão do conteúdo antes da exportação. Estas telas são estudos de interface.</p></div></div>
+<div class="strip"><button type="button" class="shot ebook-inicio" data-gallery="E-bookfy" data-caption="Primeiro desenho da divisão de conteúdo em Python" aria-label="Ampliar imagem. Primeiro desenho da divisão de conteúdo em Python"><img alt="Primeiro desenho da divisão de conteúdo em Python" loading="lazy" src="acervo/ebook-inicio.webp"></button><button type="button" class="shot ebook-ideia" data-gallery="E-bookfy" data-caption="O desafio de levar o conteúdo até o PDF" aria-label="Ampliar imagem. O desafio de levar o conteúdo até o PDF"><img alt="O desafio de levar o conteúdo até o PDF" loading="lazy" src="acervo/ebook-ideia.webp"></button><button type="button" class="shot ebook-painel" data-gallery="E-bookfy" data-caption="Estudo da biblioteca de e-books" aria-label="Ampliar imagem. Estudo da biblioteca de e-books"><img alt="Estudo da biblioteca de e-books" loading="lazy" src="acervo/ebook-painel.webp"></button><button type="button" class="shot ebook-editor" data-gallery="E-bookfy" data-caption="Estudo da tela de edição" aria-label="Ampliar imagem. Estudo da tela de edição"><img alt="Estudo da tela de edição" loading="lazy" src="acervo/ebook-editor.webp"></button></div></details>
+<details class="notebook"><summary><b>IndieSquad</b><small>Agentes de IA</small><i><svg><use href="#plus"/></svg></i></summary>
+<div class="detail"><div><h3>Uma equipe dentro de um Kanban</h3><p>Queria coordenar agentes de pesquisa, escrita, design e redes sociais como uma equipe de conteúdo. Se o texto mudou, como saber quem trabalhou na tarefa e quanto ela consumiu?</p></div>
+<div><h3>O que construí</h3><p>Estruturei um protótipo em PHP com Supabase, um registro de agentes, um orquestrador de tarefas e um contador de tokens. A interface ganhou a lógica de um RPG, com guilda, missões e personagens.</p></div></div></details>
+</section>
+
 <section id="trajetoria" class="history">
 <div class="wrap section">
 <div><span class="eyebrow">Trajetória</span><h2>Aprendi<br>fazendo<span>.</span></h2><span class="scribble">E errando também.</span></div>
 <div class="timeline">
-<article><span>2024 – 2025</span><h3>Neo Takumi</h3><p>Cofundei um e-commerce de periféricos com amigos. Criei páginas de produto, montei o Kanban e escrevi tutoriais pro time. Tivemos clientes, vendas e uma parceria com o Juventus-SP. A empresa acabou fechando.</p></article>
-<article><span>2025</span><h3>Escola 5.0</h3><p>Fui um dos primeiros funcionários e fiz de tudo um pouco. Vendi, treinei a equipe comercial, desenhei processos e preparei materiais didáticos. Era comum descobrir um problema falando com um cliente e já voltar pra ajustar o fluxo.</p></article>
-<article><span>2025 – 2026</span><h3>Três pódios em hackathons</h3><p>Além da Recova e do LegislAI, cheguei à final do Adapta + Skip com o Patrick e o Tarug. Entre 100 times, quatro passaram. Ficamos em 2º na primeira etapa e em 3º na segunda. Entregamos o vídeo e a demo às 23h59.</p><a class="inline" target="_blank" rel="noopener" href="https://youtu.be/o9ZL2KRRJ4s"><svg><use href="#play"/></svg>Ver demo do desafio</a></article>
-<article><span>2026</span><h3>Wave e HackBrasil</h3><p>Entrei na Comunidade Wave do Inteli e recebi mentoria individual. No HackBrasil, a submissão da Forseti ficou salva como rascunho e não entrou na avaliação. Foi frustrante. Depois do prazo, seguimos pesquisando o problema.</p></article>
+<article id="neo"><img class="neomark" src="acervo/neo-logo.webp" alt="" loading="lazy"><span>2024 – 2025 · Cofundador</span><h3>Neo Takumi</h3>
+<p>Montei uma loja de periféricos com amigos. Quando a gente começou a vender, ficou evidente que todo mundo precisava saber tocar uma parte da operação sem depender de uma única pessoa.</p>
+<p>Organizei o Kanban no Notion, preparei tutoriais e trabalhei na marca e nas páginas de venda. Um dos desafios era explicar por que alguém compraria um teclado de três teclas e um botão. Na página do MacroPad, a gente precisava mostrar os atalhos que ele tornava possíveis.</p>
+<div class="archive neo"><button type="button" class="shot neo-conceito" data-gallery="Neo Takumi" data-caption="Conceito visual da loja Neo Takumi" aria-label="Ampliar imagem. Conceito visual da loja Neo Takumi"><img alt="Conceito visual da loja Neo Takumi" loading="lazy" src="acervo/neo-conceito.webp"></button><button type="button" class="shot neo-loja" data-gallery="Neo Takumi" data-caption="Página inicial da loja, preservada no portfólio anterior" aria-label="Ampliar imagem. Página inicial da loja, preservada no portfólio anterior"><img alt="Página inicial da loja, preservada no portfólio anterior" loading="lazy" src="acervo/neo-loja.webp"></button><button type="button" class="shot neo-produto" data-gallery="Neo Takumi" data-caption="Página de venda do MacroPad Neo" aria-label="Ampliar imagem. Página de venda do MacroPad Neo"><img alt="Página de venda do MacroPad Neo" loading="lazy" src="acervo/neo-produto.webp"></button><button type="button" class="shot neo-teclado" data-gallery="Neo Takumi" data-caption="Peça de produto do teclado Snow Walker" aria-label="Ampliar imagem. Peça de produto do teclado Snow Walker"><img alt="Peça de produto do teclado Snow Walker" loading="lazy" src="acervo/neo-teclado.webp"></button><button type="button" class="shot neo-detalhes" data-gallery="Neo Takumi" data-caption="Como apresentamos as características do teclado" aria-label="Ampliar imagem. Como apresentamos as características do teclado"><img alt="Como apresentamos as características do teclado" loading="lazy" src="acervo/neo-detalhes.webp"></button></div>
+<p>O primeiro registro é um estudo visual. Os dois seguintes mostram a loja e a página de produto como apareciam no meu portfólio da época. Tivemos vendas e uma parceria com o Juventus-SP. A Neo acabou fechando.</p>
+</article>
+<article id="escola"><span>2025 · Intraempreendedorismo</span><h3>Escola 5.0</h3>
+<p>Na Escola 5.0 da professora Renata Correa, eu fui um dos primeiros funcionários. Parte do trabalho era ajudar profissionais a transformar o que sabiam em cursos online. Eu atendia, vendia e também treinava quem ia fazer a próxima venda.</p>
+<div class="archive escola"><button type="button" class="shot escola-logo" data-gallery="Escola 5.0" data-caption="Logo da Escola 5.0" aria-label="Ampliar imagem. Logo da Escola 5.0"><img alt="Logo da Escola 5.0" loading="lazy" src="acervo/escola-logo.webp"></button><button type="button" class="shot escola-post" data-gallery="Escola 5.0" data-caption="Campanha de produção de cursos da professora Renata Correa" aria-label="Ampliar imagem. Campanha de produção de cursos da professora Renata Correa"><img alt="Campanha de produção de cursos da professora Renata Correa" loading="lazy" src="acervo/escola-post.webp"></button><button type="button" class="shot escola-capa" data-gallery="Escola 5.0" data-caption="Capa do carrossel sobre marketing digital" aria-label="Ampliar imagem. Capa do carrossel sobre marketing digital"><img alt="Capa do carrossel sobre marketing digital" loading="lazy" src="acervo/escola-capa.webp"></button></div>
+<p>No atendimento, uma conversa podia começar no Instagram e continuar no WhatsApp. Pra equipe saber o que fazer depois, desenhei fluxos, organizei materiais de treinamento e ajudei a estruturar a passagem entre o primeiro contato, a reunião de diagnóstico e a negociação.</p>
+<p>Foi ali que comecei a pensar em automação a partir do que via nas conversas com clientes.</p>
+<a class="inline" href="https://www.instagram.com/renatacorreamarketingdigital/" target="_blank" rel="noopener">Instagram da professora Renata Correa</a>
+</article>
+<article><span>2025 – 2026 · Comunidade e produto</span><h3>Três pódios e a Wave</h3><p>Entrei na Comunidade Wave do Inteli e recebi mentoria individual. Nos hackathons, passei de aprender a desenhar telas durante o LegislAI a defender uma solução no palco do Adapta Summit.</p>
+<p>Os três pódios vieram no Devs de Impacto, no Adapta + Skip e no Agents for Commerce. Na Forseti, a pesquisa continuou mesmo sem a avaliação do HackBrasil.</p>
+<a href="#adapta" class="inline">Ver os bastidores do Adapta</a></article>
 </div>
 </div></section>
+<dialog id="viewer" aria-labelledby="mediaTitle">
+<div class="view-head"><b id="mediaTitle"></b><button class="close" aria-label="Fechar"><svg><use href="#plus"/></svg></button></div>
+<div id="stage"></div>
+<div class="view-foot"><button class="prev">Anterior</button><span id="counter" aria-live="polite"></span><button class="next">Próxima</button><a class="outside" target="_blank" rel="noopener">Abrir no YouTube</a></div>
+</dialog>
 <section class="wrap section about" id="sobre">
 <figure><img src="atlas/noite.webp" alt="Gabriel Sacilotto, de óculos, olhando para o alto à noite" width="720" height="960" loading="lazy"><figcaption>Eu, fora dos pixels.</figcaption></figure>
 <div><span class="eyebrow">Sobre mim</span><h2>Por que<br>generalista?</h2>

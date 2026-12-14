@@ -49,16 +49,99 @@ const stages=[
   ['O centro de distribuição confirmou o dia 25. Falta alinhar a mudança com o cliente.', 'Criar tarefa'],
   ['Tarefa do fornecedor criada. Avisar o cliente e confirmar a nova janela de entrega.', 'Reiniciar simulação']
 ];
-let stage=0;
+let stepIndex=0;
 $('.reconcile').onclick=()=>{
-  stage=(stage+1)%stages.length;
-  $('.demo').dataset.step=stage;
-  $('.result').textContent=stages[stage][0];
-  $('.reconcile').textContent=stages[stage][1];
+  stepIndex=(stepIndex+1)%stages.length;
+  $('.demo').dataset.step=stepIndex;
+  $('.result').textContent=stages[stepIndex][0];
+  $('.reconcile').textContent=stages[stepIndex][1];
 };
+const panels = all('.feature-media > :not(.segments)');
 all('.segments button').forEach((button,i)=>{
   button.onclick=()=>{
     all('.segments button').forEach(el=>el.setAttribute('aria-pressed',el===button));
-    ['.cover','.demo','.screen'].forEach((selector,j)=>$(selector).hidden=i!==j);
+    panels.forEach((panel,j)=>{
+      if(i!==j) panel.querySelector('video')?.pause();
+      panel.hidden=i!==j;
+    });
   };
 });
+for (const film of all('.film')) {
+  const movie=film.querySelector('video');
+  const start=film.querySelector('.filmStart');
+  movie.controls=false;
+  movie.addEventListener('play',()=>{start.hidden=true;movie.controls=true});
+  movie.addEventListener('ended',()=>{start.hidden=false;movie.controls=false});
+  start.onclick=async ()=>{
+    start.hidden=true;
+    try {await movie.play();movie.focus()} catch {movie.controls=true;}
+  };
+}
+const viewer=$('#viewer'), stage=$('#stage'), title=$('#mediaTitle'), counter=$('#counter');
+let gallery=[],index=0;
+function showImage(n){
+  index=(n+gallery.length)%gallery.length;
+  const shot=gallery[index];
+  const image=new Image();
+  image.alt=shot.dataset.caption;
+  image.src=shot.querySelector('img').src;
+  title.textContent=image.alt;
+  counter.textContent=(index+1)+' / '+gallery.length;
+  stage.replaceChildren(image);
+}
+function showMedia(link){
+  all('.film video').forEach(v=>v.pause());
+  const {yt,clip,label}=link.dataset;
+  const photo=!!link.dataset.gallery;
+  $('.outside').hidden=!yt;
+  $('.view-foot').hidden=!!clip;
+  for(const node of [counter,$('.prev'),$('.next')])node.hidden=!photo;
+  title.textContent=label||'';
+  viewer.dataset.kind=photo?'gallery':clip?'clip':'youtube';
+  if(photo){
+    gallery=all('[data-gallery]').filter(x=>x.dataset.gallery===link.dataset.gallery);
+    showImage(gallery.indexOf(link));
+  }else if(yt){
+    const player=document.createElement('iframe');
+    player.title=label;
+    player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen=true;
+    player.referrerPolicy='strict-origin-when-cross-origin';
+    player.src='https://www.youtube-nocookie.com/embed/'+yt+'?autoplay=1&playsinline=1&rel=0';
+    $('.outside').href=link.href;
+    stage.replaceChildren(player);
+  }else{
+    const player=document.createElement('video');player.poster="acervo/recova-tela.webp";
+    player.controls=true;
+    player.playsInline=true;
+    player.muted=true;
+    player.autoplay=true;
+    player.src=clip;
+    stage.replaceChildren(player);
+  }
+  viewer.showModal();
+}
+for(const item of all('[data-gallery],[data-yt],[data-clip]')){
+  item.setAttribute('aria-haspopup','dialog');
+  item.addEventListener('click',event=>{
+    if(event.metaKey||event.ctrlKey||event.shiftKey)return;
+    event.preventDefault();
+    showMedia(item);
+  });
+}
+$('.close').onclick=()=>viewer.close();
+$('.prev').onclick=()=>showImage(index-1);
+$('.next').onclick=()=>showImage(index+1);
+viewer.addEventListener('close',()=>{stage.replaceChildren();gallery=[]});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+viewer.onkeydown=e=>{
+  if(!gallery.length)return;
+  if(e.key==='ArrowLeft')showImage(index-1);
+  if(e.key==='ArrowRight')showImage(index+1);
+};
+let startX;
+stage.ontouchstart=e=>{startX=e.touches[0].clientX};
+stage.ontouchend=e=>{
+  const delta=e.changedTouches[0].clientX-startX;
+  if(gallery.length&&Math.abs(delta)>55)showImage(index+(delta>0?-1:1));
+};
